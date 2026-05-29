@@ -1,0 +1,17 @@
+```text
+POST /crop
+
+Form-Data:
+
+file     = spread.jpg
+
+x1       = 0
+y1       = 0
+width1   = 2000
+height1  = 2000
+
+x2       = 2000
+y2       = 0
+width2   = 2000
+height2  = 2000
+```
